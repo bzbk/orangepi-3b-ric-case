@@ -1,0 +1,6 @@
+step/
+预览/
+*.blend1
+__pycache__/
+*.pyc
+*.tmp
